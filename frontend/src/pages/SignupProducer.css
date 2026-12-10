@@ -1,0 +1,254 @@
+
+/* ==============================
+   PRODUCER SIGNUP PAGE
+================================ */
+
+.producer-signup-container {
+  min-height: calc(100vh - 78px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(167, 139, 250, 0.13), transparent 30%),
+    radial-gradient(circle at 90% 85%, rgba(16, 31, 60, 0.08), transparent 30%),
+    #f5f7fb;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.producer-signup-card {
+  width: 100%;
+  max-width: 465px;
+  padding: 32px 42px;
+  background: #ffffff;
+  border: 1px solid #edf0f6;
+  border-radius: 19px;
+  box-shadow: 0 15px 45px rgba(16, 31, 60, 0.09);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Branding */
+
+.producer-signup-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 23px;
+}
+
+.producer-signup-logo {
+  color: #101f3c;
+  text-decoration: none;
+  font-size: 29px;
+  font-weight: 850;
+  letter-spacing: -1.3px;
+}
+
+.producer-signup-logo span:first-child {
+  color: #101f3c;
+}
+
+.producer-signup-dot {
+  color: #a78bfa;
+}
+
+.producer-signup-label {
+  color: #929bad;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+/* Heading */
+
+.producer-signup-heading {
+  margin-bottom: 22px;
+}
+
+.producer-signup-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+  border-radius: 15px;
+  background: #f0edff;
+  font-size: 24px;
+}
+
+.producer-signup-heading h2 {
+  margin: 0 0 8px;
+  color: #101f3c;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.producer-signup-heading p {
+  max-width: 335px;
+  margin: 0 auto;
+  color: #7d8799;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+/* Form */
+
+.producer-signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.producer-signup-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.producer-signup-input-group label {
+  color: #263651;
+  font-size: 12.5px;
+  font-weight: 650;
+}
+
+.producer-signup-input-group input,
+.producer-signup-input-group textarea {
+  width: 100%;
+  padding: 0 13px;
+  border: 1px solid #e1e6ef;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: #263651;
+  font-family: inherit;
+  font-size: 12.5px;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+.producer-signup-input-group input {
+  height: 44px;
+}
+
+.producer-signup-input-group textarea {
+  min-height: 75px;
+  padding-top: 11px;
+  resize: vertical;
+}
+
+.producer-signup-input-group input::placeholder,
+.producer-signup-input-group textarea::placeholder {
+  color: #a5adba;
+}
+
+.producer-signup-input-group input:focus,
+.producer-signup-input-group textarea:focus {
+  border-color: #a78bfa;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.13);
+}
+
+.producer-signup-hint {
+  color: #929bad;
+  font-size: 10.5px;
+}
+
+/* Signup Button */
+
+.producer-signup-button {
+  width: 100%;
+  min-height: 47px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #101f3c;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.producer-signup-button:hover:not(:disabled) {
+  background: #263d65;
+  box-shadow: 0 6px 16px rgba(16, 31, 60, 0.18);
+  transform: translateY(-2px);
+}
+
+.producer-signup-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.producer-signup-button span {
+  font-size: 19px;
+}
+
+/* Login Link */
+
+.producer-signup-login-link {
+  margin: 19px 0 0;
+  color: #7d8799;
+  font-size: 12.5px;
+}
+
+.producer-signup-login-link a {
+  color: #7052bd;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.producer-signup-login-link a:hover {
+  color: #101f3c;
+  text-decoration: underline;
+}
+
+/* Bottom Note */
+
+.producer-signup-bottom-note {
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f5;
+  color: #9aa3b2;
+  font-size: 10.5px;
+}
+
+.producer-signup-bottom-note span {
+  color: #a78bfa;
+  margin-right: 4px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .producer-signup-container {
+    min-height: calc(100vh - 68px);
+    padding: 25px 15px;
+  }
+
+  .producer-signup-card {
+    padding: 28px 23px;
+    border-radius: 15px;
+  }
+
+  .producer-signup-heading h2 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 360px) {
+  .producer-signup-card {
+    padding: 25px 17px;
+  }
+}
